@@ -11,7 +11,7 @@
 <body>
 <main>
 <h1>Lune Privacy Policy</h1>
-<p class="date">Last updated 21 December 2026</p>
+<p class="date">Last updated 22 December 2026</p>
 
 <p>Lune is a music player for iPhone Duo, iPhone and iPad. It plays your Apple Music subscription and library, and your own Navidrome or Subsonic server if you add one, one at a time. It is a player over music you already have, not a music service of its own. This page says plainly what the app does with your information.</p>
 
@@ -30,6 +30,7 @@
 <h2>Your own server</h2>
 <p>You can add a Navidrome or other Subsonic server of your own. The address and username you enter are kept in the app's settings on your iPhone or iPad, and the password is kept in the device's Keychain. They are sent only to the address you entered, over HTTPS, and nowhere else. Each request carries your username and a token made from your password, rather than the password itself.</p>
 <p>Where your server offers API keys, you can sign in with a key you made for Lune on your server instead of your password. The key is kept in the device's Keychain in the password's place, and the password is then neither kept nor sent. The key is sent only to the address you entered, over HTTPS, and each request carries the key alone, without your username. You can revoke the key on your server at any time, for example if you lose your iPhone or iPad.</p>
+<p>If your server sits behind a proxy that asks for a header, such as an access token, you can add the header in the app. Its name and value are kept in the device's Keychain, never synced to iCloud, and are removed when you sign out. Headers are sent only with requests to your server, at the address you entered, over HTTPS, and never to Apple or any other address. If your server redirects a request to another address, the app takes the headers off first. The one exception is a download: iOS follows a download's redirect itself, so a server that redirected a download to another address would pass the headers on there.</p>
 <p>Until you first sign in to a server, the sign-in form starts filled in with Navidrome's public demo server (demo.navidrome.org), run by the Navidrome project, not by the developer. Nothing is sent to it unless you tap Connect. If you do, the app talks to the demo exactly as it would to your own server, and Navidrome's own policies apply there.</p>
 <p>The app asks your server for:</p>
 <ul>
